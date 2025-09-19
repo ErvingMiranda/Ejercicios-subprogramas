@@ -1,0 +1,14 @@
+C:\Users\ferza\Desktop\ejercicios clase\ejercicio 8, numeros primos\ejercicio 8, numeros primos\bin\Debug\net8.0\ejercicio 8, numeros primos.exe
+C:\Users\ferza\Desktop\ejercicios clase\ejercicio 8, numeros primos\ejercicio 8, numeros primos\bin\Debug\net8.0\ejercicio 8, numeros primos.deps.json
+C:\Users\ferza\Desktop\ejercicios clase\ejercicio 8, numeros primos\ejercicio 8, numeros primos\bin\Debug\net8.0\ejercicio 8, numeros primos.runtimeconfig.json
+C:\Users\ferza\Desktop\ejercicios clase\ejercicio 8, numeros primos\ejercicio 8, numeros primos\bin\Debug\net8.0\ejercicio 8, numeros primos.dll
+C:\Users\ferza\Desktop\ejercicios clase\ejercicio 8, numeros primos\ejercicio 8, numeros primos\bin\Debug\net8.0\ejercicio 8, numeros primos.pdb
+C:\Users\ferza\Desktop\ejercicios clase\ejercicio 8, numeros primos\ejercicio 8, numeros primos\obj\Debug\net8.0\ejercicio 8, numeros primos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ferza\Desktop\ejercicios clase\ejercicio 8, numeros primos\ejercicio 8, numeros primos\obj\Debug\net8.0\ejercicio 8, numeros primos.AssemblyInfoInputs.cache
+C:\Users\ferza\Desktop\ejercicios clase\ejercicio 8, numeros primos\ejercicio 8, numeros primos\obj\Debug\net8.0\ejercicio 8, numeros primos.AssemblyInfo.cs
+C:\Users\ferza\Desktop\ejercicios clase\ejercicio 8, numeros primos\ejercicio 8, numeros primos\obj\Debug\net8.0\ejercicio 8, numeros primos.csproj.CoreCompileInputs.cache
+C:\Users\ferza\Desktop\ejercicios clase\ejercicio 8, numeros primos\ejercicio 8, numeros primos\obj\Debug\net8.0\ejercicio 8, numeros primos.dll
+C:\Users\ferza\Desktop\ejercicios clase\ejercicio 8, numeros primos\ejercicio 8, numeros primos\obj\Debug\net8.0\refint\ejercicio 8, numeros primos.dll
+C:\Users\ferza\Desktop\ejercicios clase\ejercicio 8, numeros primos\ejercicio 8, numeros primos\obj\Debug\net8.0\ejercicio 8, numeros primos.pdb
+C:\Users\ferza\Desktop\ejercicios clase\ejercicio 8, numeros primos\ejercicio 8, numeros primos\obj\Debug\net8.0\ejercicio 8, numeros primos.genruntimeconfig.cache
+C:\Users\ferza\Desktop\ejercicios clase\ejercicio 8, numeros primos\ejercicio 8, numeros primos\obj\Debug\net8.0\ref\ejercicio 8, numeros primos.dll

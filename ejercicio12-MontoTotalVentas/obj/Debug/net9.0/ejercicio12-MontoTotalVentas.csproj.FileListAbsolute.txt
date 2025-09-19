@@ -1,0 +1,14 @@
+C:\Users\ervin\Documents\Ejercicios subprogramas\ejercicio12-MontoTotalVentas\bin\Debug\net9.0\ejercicio12-MontoTotalVentas.exe
+C:\Users\ervin\Documents\Ejercicios subprogramas\ejercicio12-MontoTotalVentas\bin\Debug\net9.0\ejercicio12-MontoTotalVentas.deps.json
+C:\Users\ervin\Documents\Ejercicios subprogramas\ejercicio12-MontoTotalVentas\bin\Debug\net9.0\ejercicio12-MontoTotalVentas.runtimeconfig.json
+C:\Users\ervin\Documents\Ejercicios subprogramas\ejercicio12-MontoTotalVentas\bin\Debug\net9.0\ejercicio12-MontoTotalVentas.dll
+C:\Users\ervin\Documents\Ejercicios subprogramas\ejercicio12-MontoTotalVentas\bin\Debug\net9.0\ejercicio12-MontoTotalVentas.pdb
+C:\Users\ervin\Documents\Ejercicios subprogramas\ejercicio12-MontoTotalVentas\obj\Debug\net9.0\ejercicio12-MontoTotalVentas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ervin\Documents\Ejercicios subprogramas\ejercicio12-MontoTotalVentas\obj\Debug\net9.0\ejercicio12-MontoTotalVentas.AssemblyInfoInputs.cache
+C:\Users\ervin\Documents\Ejercicios subprogramas\ejercicio12-MontoTotalVentas\obj\Debug\net9.0\ejercicio12-MontoTotalVentas.AssemblyInfo.cs
+C:\Users\ervin\Documents\Ejercicios subprogramas\ejercicio12-MontoTotalVentas\obj\Debug\net9.0\ejercicio12-MontoTotalVentas.csproj.CoreCompileInputs.cache
+C:\Users\ervin\Documents\Ejercicios subprogramas\ejercicio12-MontoTotalVentas\obj\Debug\net9.0\ejercicio12-MontoTotalVentas.dll
+C:\Users\ervin\Documents\Ejercicios subprogramas\ejercicio12-MontoTotalVentas\obj\Debug\net9.0\refint\ejercicio12-MontoTotalVentas.dll
+C:\Users\ervin\Documents\Ejercicios subprogramas\ejercicio12-MontoTotalVentas\obj\Debug\net9.0\ejercicio12-MontoTotalVentas.pdb
+C:\Users\ervin\Documents\Ejercicios subprogramas\ejercicio12-MontoTotalVentas\obj\Debug\net9.0\ejercicio12-MontoTotalVentas.genruntimeconfig.cache
+C:\Users\ervin\Documents\Ejercicios subprogramas\ejercicio12-MontoTotalVentas\obj\Debug\net9.0\ref\ejercicio12-MontoTotalVentas.dll

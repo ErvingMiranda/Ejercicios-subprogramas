@@ -1,0 +1,14 @@
+C:\Users\ferza\Desktop\ejercicios clase\Ejercicio 9, edad ingresada\Ejercicio 9, edad ingresada\bin\Debug\net8.0\Ejercicio 9, edad ingresada.exe
+C:\Users\ferza\Desktop\ejercicios clase\Ejercicio 9, edad ingresada\Ejercicio 9, edad ingresada\bin\Debug\net8.0\Ejercicio 9, edad ingresada.deps.json
+C:\Users\ferza\Desktop\ejercicios clase\Ejercicio 9, edad ingresada\Ejercicio 9, edad ingresada\bin\Debug\net8.0\Ejercicio 9, edad ingresada.runtimeconfig.json
+C:\Users\ferza\Desktop\ejercicios clase\Ejercicio 9, edad ingresada\Ejercicio 9, edad ingresada\bin\Debug\net8.0\Ejercicio 9, edad ingresada.dll
+C:\Users\ferza\Desktop\ejercicios clase\Ejercicio 9, edad ingresada\Ejercicio 9, edad ingresada\bin\Debug\net8.0\Ejercicio 9, edad ingresada.pdb
+C:\Users\ferza\Desktop\ejercicios clase\Ejercicio 9, edad ingresada\Ejercicio 9, edad ingresada\obj\Debug\net8.0\Ejercicio 9, edad ingresada.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ferza\Desktop\ejercicios clase\Ejercicio 9, edad ingresada\Ejercicio 9, edad ingresada\obj\Debug\net8.0\Ejercicio 9, edad ingresada.AssemblyInfoInputs.cache
+C:\Users\ferza\Desktop\ejercicios clase\Ejercicio 9, edad ingresada\Ejercicio 9, edad ingresada\obj\Debug\net8.0\Ejercicio 9, edad ingresada.AssemblyInfo.cs
+C:\Users\ferza\Desktop\ejercicios clase\Ejercicio 9, edad ingresada\Ejercicio 9, edad ingresada\obj\Debug\net8.0\Ejercicio 9, edad ingresada.csproj.CoreCompileInputs.cache
+C:\Users\ferza\Desktop\ejercicios clase\Ejercicio 9, edad ingresada\Ejercicio 9, edad ingresada\obj\Debug\net8.0\Ejercicio 9, edad ingresada.dll
+C:\Users\ferza\Desktop\ejercicios clase\Ejercicio 9, edad ingresada\Ejercicio 9, edad ingresada\obj\Debug\net8.0\refint\Ejercicio 9, edad ingresada.dll
+C:\Users\ferza\Desktop\ejercicios clase\Ejercicio 9, edad ingresada\Ejercicio 9, edad ingresada\obj\Debug\net8.0\Ejercicio 9, edad ingresada.pdb
+C:\Users\ferza\Desktop\ejercicios clase\Ejercicio 9, edad ingresada\Ejercicio 9, edad ingresada\obj\Debug\net8.0\Ejercicio 9, edad ingresada.genruntimeconfig.cache
+C:\Users\ferza\Desktop\ejercicios clase\Ejercicio 9, edad ingresada\Ejercicio 9, edad ingresada\obj\Debug\net8.0\ref\Ejercicio 9, edad ingresada.dll

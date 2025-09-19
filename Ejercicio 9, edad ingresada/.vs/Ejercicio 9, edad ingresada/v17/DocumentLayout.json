@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ferza\\Desktop\\ejercicios clase\\Ejercicio 9, edad ingresada\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{20619BAC-3B19-409D-B0D9-C2D310755644}|Ejercicio 9, edad ingresada\\Ejercicio 9, edad ingresada.csproj|c:\\users\\ferza\\desktop\\ejercicios clase\\ejercicio 9, edad ingresada\\ejercicio 9, edad ingresada\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20619BAC-3B19-409D-B0D9-C2D310755644}|Ejercicio 9, edad ingresada\\Ejercicio 9, edad ingresada.csproj|solutionrelative:ejercicio 9, edad ingresada\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ferza\\Desktop\\ejercicios clase\\Ejercicio 9, edad ingresada\\Ejercicio 9, edad ingresada\\Program.cs",
+              "RelativeDocumentMoniker": "Ejercicio 9, edad ingresada\\Program.cs",
+              "ToolTip": "C:\\Users\\ferza\\Desktop\\ejercicios clase\\Ejercicio 9, edad ingresada\\Ejercicio 9, edad ingresada\\Program.cs",
+              "RelativeToolTip": "Ejercicio 9, edad ingresada\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T17:50:53.384Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

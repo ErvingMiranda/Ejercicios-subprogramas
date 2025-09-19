@@ -1,0 +1,14 @@
+C:\Users\ferza\Desktop\ejercicios clase\ejercicio 7, palíndromo\ejercicio 7, palíndromo\bin\Debug\net8.0\ejercicio 7, palíndromo.exe
+C:\Users\ferza\Desktop\ejercicios clase\ejercicio 7, palíndromo\ejercicio 7, palíndromo\bin\Debug\net8.0\ejercicio 7, palíndromo.deps.json
+C:\Users\ferza\Desktop\ejercicios clase\ejercicio 7, palíndromo\ejercicio 7, palíndromo\bin\Debug\net8.0\ejercicio 7, palíndromo.runtimeconfig.json
+C:\Users\ferza\Desktop\ejercicios clase\ejercicio 7, palíndromo\ejercicio 7, palíndromo\bin\Debug\net8.0\ejercicio 7, palíndromo.dll
+C:\Users\ferza\Desktop\ejercicios clase\ejercicio 7, palíndromo\ejercicio 7, palíndromo\bin\Debug\net8.0\ejercicio 7, palíndromo.pdb
+C:\Users\ferza\Desktop\ejercicios clase\ejercicio 7, palíndromo\ejercicio 7, palíndromo\obj\Debug\net8.0\ejercicio 7, palíndromo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ferza\Desktop\ejercicios clase\ejercicio 7, palíndromo\ejercicio 7, palíndromo\obj\Debug\net8.0\ejercicio 7, palíndromo.AssemblyInfoInputs.cache
+C:\Users\ferza\Desktop\ejercicios clase\ejercicio 7, palíndromo\ejercicio 7, palíndromo\obj\Debug\net8.0\ejercicio 7, palíndromo.AssemblyInfo.cs
+C:\Users\ferza\Desktop\ejercicios clase\ejercicio 7, palíndromo\ejercicio 7, palíndromo\obj\Debug\net8.0\ejercicio 7, palíndromo.csproj.CoreCompileInputs.cache
+C:\Users\ferza\Desktop\ejercicios clase\ejercicio 7, palíndromo\ejercicio 7, palíndromo\obj\Debug\net8.0\ejercicio 7, palíndromo.dll
+C:\Users\ferza\Desktop\ejercicios clase\ejercicio 7, palíndromo\ejercicio 7, palíndromo\obj\Debug\net8.0\refint\ejercicio 7, palíndromo.dll
+C:\Users\ferza\Desktop\ejercicios clase\ejercicio 7, palíndromo\ejercicio 7, palíndromo\obj\Debug\net8.0\ejercicio 7, palíndromo.pdb
+C:\Users\ferza\Desktop\ejercicios clase\ejercicio 7, palíndromo\ejercicio 7, palíndromo\obj\Debug\net8.0\ejercicio 7, palíndromo.genruntimeconfig.cache
+C:\Users\ferza\Desktop\ejercicios clase\ejercicio 7, palíndromo\ejercicio 7, palíndromo\obj\Debug\net8.0\ref\ejercicio 7, palíndromo.dll

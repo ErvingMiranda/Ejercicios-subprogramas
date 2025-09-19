@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ejercicio 10, Area de figuras varias", "ejercicio 10, Area de figuras varias\ejercicio 10, Area de figuras varias.csproj", "{4A649723-172D-448F-AC1B-74D81A002119}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4A649723-172D-448F-AC1B-74D81A002119}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4A649723-172D-448F-AC1B-74D81A002119}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4A649723-172D-448F-AC1B-74D81A002119}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4A649723-172D-448F-AC1B-74D81A002119}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {789C22E5-26E1-4B1F-8B41-6B7BD5EC3870}
+	EndGlobalSection
+EndGlobal

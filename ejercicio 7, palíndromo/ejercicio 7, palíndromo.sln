@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ejercicio 7, palíndromo", "ejercicio 7, palíndromo\ejercicio 7, palíndromo.csproj", "{9793A5AC-0CE4-470A-9B7B-4316AFEE9A29}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9793A5AC-0CE4-470A-9B7B-4316AFEE9A29}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9793A5AC-0CE4-470A-9B7B-4316AFEE9A29}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9793A5AC-0CE4-470A-9B7B-4316AFEE9A29}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9793A5AC-0CE4-470A-9B7B-4316AFEE9A29}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2359C4B9-A169-470A-8A4C-4D4078AEDC2A}
+	EndGlobalSection
+EndGlobal

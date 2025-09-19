@@ -1,0 +1,14 @@
+C:\Users\ferza\Desktop\ejercicios clase\ejercicio 3, verificación de pares\ejercicio 3, verificación de pares\bin\Debug\net8.0\ejercicio 3, verificación de pares.exe
+C:\Users\ferza\Desktop\ejercicios clase\ejercicio 3, verificación de pares\ejercicio 3, verificación de pares\bin\Debug\net8.0\ejercicio 3, verificación de pares.deps.json
+C:\Users\ferza\Desktop\ejercicios clase\ejercicio 3, verificación de pares\ejercicio 3, verificación de pares\bin\Debug\net8.0\ejercicio 3, verificación de pares.runtimeconfig.json
+C:\Users\ferza\Desktop\ejercicios clase\ejercicio 3, verificación de pares\ejercicio 3, verificación de pares\bin\Debug\net8.0\ejercicio 3, verificación de pares.dll
+C:\Users\ferza\Desktop\ejercicios clase\ejercicio 3, verificación de pares\ejercicio 3, verificación de pares\bin\Debug\net8.0\ejercicio 3, verificación de pares.pdb
+C:\Users\ferza\Desktop\ejercicios clase\ejercicio 3, verificación de pares\ejercicio 3, verificación de pares\obj\Debug\net8.0\ejercicio 3, verificación de pares.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ferza\Desktop\ejercicios clase\ejercicio 3, verificación de pares\ejercicio 3, verificación de pares\obj\Debug\net8.0\ejercicio 3, verificación de pares.AssemblyInfoInputs.cache
+C:\Users\ferza\Desktop\ejercicios clase\ejercicio 3, verificación de pares\ejercicio 3, verificación de pares\obj\Debug\net8.0\ejercicio 3, verificación de pares.AssemblyInfo.cs
+C:\Users\ferza\Desktop\ejercicios clase\ejercicio 3, verificación de pares\ejercicio 3, verificación de pares\obj\Debug\net8.0\ejercicio 3, verificación de pares.csproj.CoreCompileInputs.cache
+C:\Users\ferza\Desktop\ejercicios clase\ejercicio 3, verificación de pares\ejercicio 3, verificación de pares\obj\Debug\net8.0\ejercicio 3, verificación de pares.dll
+C:\Users\ferza\Desktop\ejercicios clase\ejercicio 3, verificación de pares\ejercicio 3, verificación de pares\obj\Debug\net8.0\refint\ejercicio 3, verificación de pares.dll
+C:\Users\ferza\Desktop\ejercicios clase\ejercicio 3, verificación de pares\ejercicio 3, verificación de pares\obj\Debug\net8.0\ejercicio 3, verificación de pares.pdb
+C:\Users\ferza\Desktop\ejercicios clase\ejercicio 3, verificación de pares\ejercicio 3, verificación de pares\obj\Debug\net8.0\ejercicio 3, verificación de pares.genruntimeconfig.cache
+C:\Users\ferza\Desktop\ejercicios clase\ejercicio 3, verificación de pares\ejercicio 3, verificación de pares\obj\Debug\net8.0\ref\ejercicio 3, verificación de pares.dll
