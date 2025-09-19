@@ -17,7 +17,7 @@ class Programa
         while (reiniciar)
         {
             Console.Clear();
-            Console.WriteLine("Ingrese una contraseña para validar:");
+            Console.Write("Ingrese una contraseña para validar:");
             string contraseña = Console.ReadLine();
 
             ValidarContraseña(contraseña);
