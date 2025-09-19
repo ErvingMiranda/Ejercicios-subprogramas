@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ejercicio11-ValidaciónContraseña")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ee1f9a353490ab91eac783987be3cc4278ce3574")]
 [assembly: System.Reflection.AssemblyProductAttribute("ejercicio11-ValidaciónContraseña")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ejercicio11-ValidaciónContraseña")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

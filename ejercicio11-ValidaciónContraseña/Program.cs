@@ -24,7 +24,7 @@ class Programa
 
             while (true)
             {
-                Console.WriteLine("\n¿Desea validar otra contraseña? (s/n):");
+                Console.Write("\n¿Desea validar otra contraseña? (s/n):");
                 string opcion = Console.ReadLine().ToLower();
 
                 if (opcion == "s")

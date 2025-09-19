@@ -1,35 +1,64 @@
 ﻿/*
-12.	Una tienda desea calcular el monto total de ventas realizadas en un día. Para ello, se necesita un programa que solicite al usuario:
+12. Una tienda desea calcular el monto total de ventas realizadas en un día. 
+Para ello, se necesita un programa que solicite al usuario:
 
--	La cantidad de clientes atendidos durante el día.
--	El monto de la compra realizada por cada cliente.
--	El programa debe procesar cada monto ingresado y mostrar al final el total acumulado de ventas del día.
+- La cantidad de clientes atendidos durante el día.
+- El monto de la compra realizada por cada cliente.
+- El programa debe procesar cada monto ingresado y mostrar al final el total acumulado de ventas del día.
+
 Restricción: 
--	No se deben utilizar arreglos ni listas. Solo se debe usar una variable acumuladora y estructuras de control como bucles.
--	Utilizar una función para validar monto y otra para validar clientes.
+- No se deben utilizar arreglos ni listas. Solo se debe usar una variable acumuladora y estructuras de control como bucles.
+- Utilizar una función para validar monto y otra para validar clientes.
 */
 using System;
 
-class Programa
+class Program
 {
     static void Main(string[] args)
     {
-        Console.Clear();
-        Console.WriteLine("=== Cálculo de ventas diarias ===");
+        bool reiniciar = true;
 
-        int cantidadClientes = ValidarClientes();
-
-        double totalVentas = 0;
-
-        for (int i = 1; i <= cantidadClientes; i++)
+        while (reiniciar)
         {
-            Console.WriteLine($"\nCliente #{i}:");
-            double montoCompra = ValidarMonto();
-            totalVentas += montoCompra;
-        }
+            Console.Clear();
+            Console.WriteLine("=== Cálculo de ventas diarias ===");
 
-        Console.WriteLine("\n================================");
-        Console.WriteLine($"Total acumulado de ventas del día: {totalVentas:C2}");
+            int cantidadClientes = ValidarClientes();
+
+            double totalVentas = 0;
+
+            for (int i = 1; i <= cantidadClientes; i++)
+            {
+                Console.WriteLine($"\nCliente #{i}:");
+                double montoCompra = ValidarMonto();
+                totalVentas += montoCompra;
+            }
+
+            Console.WriteLine("\n================================");
+            Console.WriteLine($"Total acumulado de ventas del día: {totalVentas:C2}");
+
+            // Preguntar si se desea reiniciar
+            while (true)
+            {
+                Console.Write("\n¿Desea validar otra contraseña? (s/n):");
+                string opcion = Console.ReadLine().ToLower();
+
+                if (opcion == "s")
+                {
+                    reiniciar = true;
+                    break;
+                }
+                else if (opcion == "n")
+                {
+                    reiniciar = false;
+                    break;
+                }
+                else
+                {
+                    Console.WriteLine("Opción no válida. Intente de nuevo.");
+                }
+            }
+        }
     }
 
     // Validar la cantidad de clientes

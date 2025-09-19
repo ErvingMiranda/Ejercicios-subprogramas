@@ -12,3 +12,4 @@ C:\Users\ervin\Documents\Ejercicios subprogramas\ejercicio12-MontoTotalVentas\ob
 C:\Users\ervin\Documents\Ejercicios subprogramas\ejercicio12-MontoTotalVentas\obj\Debug\net9.0\ejercicio12-MontoTotalVentas.pdb
 C:\Users\ervin\Documents\Ejercicios subprogramas\ejercicio12-MontoTotalVentas\obj\Debug\net9.0\ejercicio12-MontoTotalVentas.genruntimeconfig.cache
 C:\Users\ervin\Documents\Ejercicios subprogramas\ejercicio12-MontoTotalVentas\obj\Debug\net9.0\ref\ejercicio12-MontoTotalVentas.dll
+C:\Users\ervin\Documents\Ejercicios subprogramas\ejercicio12-MontoTotalVentas\obj\Debug\net9.0\ejercicio12-MontoTotalVentas.sourcelink.json
