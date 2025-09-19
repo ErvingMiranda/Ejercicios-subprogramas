@@ -40,7 +40,7 @@ class Program
             // Preguntar si se desea reiniciar
             while (true)
             {
-                Console.Write("\n¿Desea validar otra contraseña? (s/n):");
+                Console.Write("\n¿Desea calcular otro monto? (s/n):");
                 string opcion = Console.ReadLine().ToLower();
 
                 if (opcion == "s")
